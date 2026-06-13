@@ -1,0 +1,20 @@
+@extends('layouts.site')
+
+@section('title', 'Home')
+
+@section('content')
+    @include('components.site.sections.hero')
+    @include('components.site.sections.trust-indicators')
+    @include('components.site.sections.mission')
+    @include('components.site.sections.impact-metrics')
+    @include('components.site.sections.featured-story')
+    @include('components.site.sections.programs-overview')
+    @include('components.site.sections.house-plan')
+    @include('components.site.sections.impact-quote')
+    @include('components.site.sections.parallax-cta')
+    @include('components.site.sections.get-involved')
+    @include('components.site.sections.testimonials')
+    @include('components.site.sections.partners')
+    @include('components.site.sections.news-insights')
+    @include('components.site.sections.newsletter')
+@endsection
